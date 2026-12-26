@@ -49,7 +49,7 @@ Concevoir une mémoire explicite qui décide quoi conserver, retrouver, mettre �
 - **Extensions** : mémoire épisodique/sémantique séparée, chiffrement, expiration automatique.
 - **Faisabilité** : base locale ou Qdrant ; GPU non requis ; données synthétiques obligatoires ; budget cible inférieur à 5 €. Plan B : embeddings locaux.
 
-**CoursIA** : [Persistent Memory](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/14_Persistent_Memory.ipynb) · [Hands-On Grounding](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/01-Hands-On-Grounding.ipynb) · [Stockage vectoriel](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/05-Stockage-Vectoriel.ipynb)
+**CoursIA** : [Persistent Memory](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-14-Persistent_Memory-Python.ipynb) · [Hands-On Grounding](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/RAG-01-Hands-On-Grounding-Python.ipynb) · [Stockage vectoriel](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/RAG-05-Stockage-Vectoriel-Python.ipynb)
 
 **Références** : [MemGPT](https://arxiv.org/abs/2310.08560) · [Qdrant — Payload](https://qdrant.tech/documentation/concepts/payload/) · [OWASP — LLM02 Insecure Output Handling](https://genai.owasp.org/llmrisk/llm02-insecure-output-handling/)
 
@@ -66,7 +66,7 @@ Indexer un corpus mêlant texte et images, puis répondre à des questions dont 
 - **Extensions** : OCR, tableaux, late fusion, cache d'embeddings.
 - **Faisabilité** : Qdrant ou Kernel Memory ; API vision possible ; budget cible inférieur à 15 €. Plan B : embeddings et légendes pré-calculés.
 
-**CoursIA** : [Kernel Memory Multimodal](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/09-KernelMemory-Multimodal.ipynb) · [Kernel Memory In Process](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/06-KernelMemory-InProcess.ipynb) · [Semantic Kernel Multimodal](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/07-SemanticKernel-MultiModal.ipynb)
+**CoursIA** : [Kernel Memory Multimodal](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/RAG-09-KernelMemory-Multimodal-Python.ipynb) · [Kernel Memory In Process](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/RAG-06-KernelMemory-InProcess-CSharp.ipynb) · [Semantic Kernel Multimodal](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/SemanticKernel-07-MultiModal-Python.ipynb)
 
 **Références** : [Microsoft Kernel Memory](https://github.com/microsoft/kernel-memory) · [CLIP](https://arxiv.org/abs/2103.00020) · [Qdrant — Multivectors](https://qdrant.tech/documentation/concepts/vectors/#multivectors)
 
@@ -83,7 +83,7 @@ Comparer sur un même corpus l'injection du document complet, un RAG simple et u
 - **Extensions** : compression de contexte, cache, questions multi-documents.
 - **Faisabilité** : API texte ou modèle local ; budget cible inférieur à 12 €. Plan B : réponses mises en cache et corpus réduit.
 
-**CoursIA** : [Long Context Strategies](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/10c_Long_Context_Strategies.ipynb) · [RAG moderne](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/05_RAG_Modern.ipynb)
+**CoursIA** : [Long Context Strategies](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-10c-Long_Context_Strategies-Python.ipynb) · [RAG moderne](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-05-RAG_Modern-Python.ipynb)
 
 **Références** : [Lost in the Middle](https://arxiv.org/abs/2307.03172) · [RAG](https://arxiv.org/abs/2005.11401) · [LongBench](https://arxiv.org/abs/2308.14508)
 
@@ -100,7 +100,7 @@ Construire un détecteur d'incohérences pour des documents générés de plusie
 - **Extensions** : graphe d'affirmations, réécriture corrective, détection pendant la génération.
 - **Faisabilité** : API texte ou modèle local ; budget cible inférieur à 10 €. Plan B : corpus annoté fourni sans génération.
 
-**CoursIA** : [Long Context Strategies](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/10c_Long_Context_Strategies.ipynb) · [Evaluating Generated Text](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/22_Evaluating_Generated_Text.ipynb) · [Hands-On Grounding](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/01-Hands-On-Grounding.ipynb)
+**CoursIA** : [Long Context Strategies](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-10c-Long_Context_Strategies-Python.ipynb) · [Evaluating Generated Text](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-22-Evaluating_Generated_Text-Python.ipynb) · [Hands-On Grounding](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/RAG-01-Hands-On-Grounding-Python.ipynb)
 
 **Références** : [SummaC](https://arxiv.org/abs/2111.09525) · [AlignScore](https://arxiv.org/abs/2305.16739) · [LongBench](https://arxiv.org/abs/2308.14508)
 
@@ -117,7 +117,7 @@ Devant une demande ambiguë, un assistant peut répondre au hasard ou poser une 
 - **Extensions** : Coût d'un second échange ; demandes à trois interprétations ; question à choix fermés contre question ouverte.
 - **Faisabilité** : API texte ou modèle local ; GPU inutile ; budget cible inférieur à 5 €. Plan B : propositions du modèle versionnées en JSON et évaluation rejouée localement.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Décisions typées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03b_Typed_Decisions_System1.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Décisions typées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03b-Typed_Decisions_System1-Python.ipynb)
 
 **Références** : [Qulac](https://arxiv.org/abs/1907.06554) · [CLAM](https://arxiv.org/abs/2212.07769) · [JSON Schema](https://json-schema.org/) · [scikit-learn — information mutuelle](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mutual_info_score.html)
 
@@ -136,7 +136,7 @@ Améliorer des images dégradées en contrôlant ce que le modèle invente : le 
 - **Extensions** : restauration par instruction en langage naturel, cas sans vérité terrain, interface comparative.
 - **Faisabilité** : modèles pré-entraînés locaux ou API image ; budget cible inférieur à 12 €. Plan B : corpus d'images dégradées pré-calculé.
 
-**CoursIA** : [Édition guidée par consigne](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/01-5-Edition-Image-Prompt.ipynb) · [Basic Image Operations](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/01-3-Basic-Image-Operations.ipynb) · [Comparaison multi-modèles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/03-1-Multi-Model-Comparison.ipynb)
+**CoursIA** : [Édition guidée par consigne](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/Image-01-5-Edition-Image-Prompt-Python.ipynb) · [Basic Image Operations](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/Image-01-3-Basic-Image-Operations-Python.ipynb) · [Comparaison multi-modèles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/Image-03-1-Multi-Model-Comparison-Python.ipynb)
 
 **Références** : [Real-ESRGAN](https://arxiv.org/abs/2107.10833) · [SwinIR](https://arxiv.org/abs/2108.10257) · [LPIPS](https://arxiv.org/abs/1801.03924)
 
@@ -153,7 +153,7 @@ Générer des images d'entraînement synthétiques pour une tâche de vision pau
 - **Extensions** : randomisation de domaine, filtrage des images synthétiques, artefacts appris détectés.
 - **Faisabilité** : diffusion locale ou API image et petit CNN ; GPU partagé utile mais CPU acceptable ; budget cible inférieur à 12 €. Plan B : jeu d'images synthétiques fourni.
 
-**CoursIA** : [FLUX Advanced Generation](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/02-Advanced/02-2-FLUX-1-Advanced-Generation.ipynb) · [Workflow Orchestration](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/03-2-Workflow-Orchestration.ipynb) · [Comparaison multi-modèles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/03-1-Multi-Model-Comparison.ipynb)
+**CoursIA** : [FLUX Advanced Generation](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/02-Advanced/Image-02-2-Generation-Image-Haute-Qualite-Python.ipynb) · [Workflow Orchestration](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/Image-03-2-Workflow-Orchestration-Python.ipynb) · [Comparaison multi-modèles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/03-Orchestration/Image-03-1-Multi-Model-Comparison-Python.ipynb)
 
 **Références** : [Domain Randomization](https://arxiv.org/abs/1703.06907) · [DatasetDM](https://arxiv.org/abs/2308.06160) · [Latent Diffusion](https://arxiv.org/abs/2112.10752)
 
@@ -170,7 +170,7 @@ Séparer voix, musique et bruit puis restaurer la composante utile sans introdui
 - **Extensions** : séparation temps réel, plusieurs locuteurs, estimation de confiance.
 - **Faisabilité** : Demucs et outils locaux ; GPU facultatif. Plan B : extraits courts pré-calculés.
 
-**CoursIA** : [Demucs Source Separation](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/02-Advanced/02-4-Demucs-Source-Separation.ipynb) · [Basic Audio Operations](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/01-3-Basic-Audio-Operations.ipynb)
+**CoursIA** : [Demucs Source Separation](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/02-Advanced/Audio-02-04-Separation-Sources-Audio-Python.ipynb) · [Basic Audio Operations](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/Audio-01-3-Basic-Audio-Operations-Python.ipynb)
 
 **Références** : [Demucs](https://github.com/facebookresearch/demucs) · [MUSDB18](https://sigsep.github.io/datasets/musdb.html) · [BSS Eval](https://arxiv.org/abs/1811.02508)
 
@@ -187,7 +187,7 @@ Contrôler rythme, pauses, accentuation et émotion d'une voix synthétique sur 
 - **Extensions** : SSML, transfert de style consenti, contrôle fin.
 - **Faisabilité** : voix synthétiques ou consenties uniquement ; API ou moteur local. Plan B : Kokoro local.
 
-**CoursIA** : [Expressive TTS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/02-Advanced/02-8-Expressive-TTS.ipynb) · [TTS Voice Benchmark](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/04-Applications/04-Voix/04-7-TTS-Voice-Benchmark.ipynb)
+**CoursIA** : [Expressive TTS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/02-Advanced/Audio-02-08-Expressive-TTS-Python.ipynb) · [TTS Voice Benchmark](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/04-Applications/04-Voix/Audio-04-07-TTS-Voice-Benchmark-Python.ipynb)
 
 **Références** : [SSML](https://www.w3.org/TR/speech-synthesis11/) · [P.808](https://www.itu.int/rec/P-REC-P.808) · [Kokoro](https://github.com/hexgrad/kokoro)
 
@@ -204,7 +204,7 @@ Transcrire une réunion en séparant qui a dit quoi : le projet mesure à la foi
 - **Extensions** : transcription en flux, empreinte vocale, résumé par locuteur.
 - **Faisabilité** : Whisper local ou API ; GPU non requis ; enregistrements consentis uniquement. Plan B : extrait AMI pré-découpé.
 
-**CoursIA** : [OpenAI Whisper STT](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/01-2-OpenAI-Whisper-STT.ipynb) · [Whisper Local](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/01-4-Whisper-Local.ipynb) · [Transcription Pipeline](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/04-Applications/04-2-Transcription-Pipeline.ipynb)
+**CoursIA** : [OpenAI Whisper STT](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/Audio-01-2-STT-Par-API-Python.ipynb) · [Whisper Local](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/Audio-01-4-STT-Local-GPU-Python.ipynb) · [Transcription Pipeline](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/04-Applications/Audio-04-02-Transcription-Pipeline-Python.ipynb)
 
 **Références** : [Whisper](https://arxiv.org/abs/2212.04356) · [pyannote.audio](https://github.com/pyannote/pyannote-audio) · [AMI Meeting Corpus](https://groups.inf.ed.ac.uk/ami/)
 
@@ -221,7 +221,7 @@ Produire automatiquement un épisode de podcast parlé à partir d'un sujet et d
 - **Extensions** : multi-voix, diffusion automatique, veille récurrente hebdomadaire.
 - **Faisabilité** : API texte et TTS local ou API ; budget cible inférieur à 12 €. Plan B : sources fournies et narration locale.
 
-**CoursIA** : [Audiobook Pipeline](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/04-Applications/04-Audiobook/04-6-Audiobook-Pipeline.ipynb) · [PDF Web Search](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/06_PDF_Web_Search.ipynb) · [Expressive TTS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/02-Advanced/02-8-Expressive-TTS.ipynb)
+**CoursIA** : [Audiobook Pipeline](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/04-Applications/04-Audiobook/Audio-04-06-Audiobook-Pipeline-Python.ipynb) · [PDF Web Search](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-06-PDF_Web_Search-Python.ipynb) · [Expressive TTS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/02-Advanced/Audio-02-08-Expressive-TTS-Python.ipynb)
 
 **Références** : [QAGS](https://arxiv.org/abs/2004.04228) · [P.808](https://www.itu.int/rec/P-REC-P.808) · [SSML](https://www.w3.org/TR/speech-synthesis11/)
 
@@ -238,7 +238,7 @@ Monter automatiquement des rushes bruts en séquence regardable : sélection des
 - **Extensions** : sous-titres, musique adaptée, multi-caméras.
 - **Faisabilité** : FFmpeg/MoviePy et VLM ; GPU inutile ; rushes tournés au téléphone acceptés ; budget cible inférieur à 12 €. Plan B : rushes et détections de plans fournis.
 
-**CoursIA** : [Video Workflow Orchestration](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Video/03-Orchestration/03-2-Video-Workflow-Orchestration.ipynb) · [GPT-5 Video Understanding](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Video/01-Foundation/01-2-GPT-5-Video-Understanding.ipynb) · [Video Operations Basics](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Video/01-Foundation/01-1-Video-Operations-Basics.ipynb)
+**CoursIA** : [Video Workflow Orchestration](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Video/03-Orchestration/Video-03-2-Video-Workflow-Orchestration-Python.ipynb) · [GPT-5 Video Understanding](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Video/01-Foundation/Video-01-2-Comprehension-Video-API-Python.ipynb) · [Video Operations Basics](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Video/01-Foundation/Video-01-1-Video-Operations-Basics-Python.ipynb)
 
 **Références** : [FFmpeg](https://ffmpeg.org/documentation.html) · [PySceneDetect](https://www.scenedetect.com/) · [P.1203](https://www.itu.int/rec/T-REC-P.1203)
 
@@ -255,7 +255,7 @@ Une transcription exacte peut donner un sous-titre illisible : trop long, coupé
 - **Extensions** : Débit lent et rapide sur la même phrase ; coupe aux frontières syntaxiques ; deux lignes par segment.
 - **Faisabilité** : Whisper local sur CPU pour de courts extraits ; budget cible inférieur à 3 €. Plan B : transcriptions et horodatages préparés, sans GPU ni API.
 
-**CoursIA** : [Whisper local](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/01-4-Whisper-Local.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Opérations audio de base](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/01-3-Basic-Audio-Operations.ipynb)
+**CoursIA** : [Whisper local](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/Audio-01-4-STT-Local-GPU-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Opérations audio de base](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/Audio-01-3-Basic-Audio-Operations-Python.ipynb)
 
 **Références** : [WebVTT](https://www.w3.org/TR/webvtt1/) · [W3C WAI — Captions](https://www.w3.org/WAI/media/av/captions/) · [Whisper](https://arxiv.org/abs/2212.04356) · [BBC — Subtitle Guidelines](https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/)
 
@@ -274,7 +274,7 @@ Générer un notebook pédagogique à partir d'un cahier des charges, l'exécute
 - **Extensions** : plusieurs kernels, rubric pédagogique, sandbox renforcée.
 - **Faisabilité** : Jupyter + Semantic Kernel ; exécution limitée et sans accès aux secrets ; budget cible inférieur à 8 €. Plan B : exercices Python sans réseau.
 
-**CoursIA** : [NotebookMaker](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/10-SemanticKernel-NotebookMaker.ipynb) · [NotebookMaker batch paramétré](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/10b-SemanticKernel-NotebookMaker-batch-parameterized.ipynb) · [Code Interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/07_Code_Interpreter.ipynb)
+**CoursIA** : [NotebookMaker](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/SemanticKernel-10-NotebookMaker-Python.ipynb) · [NotebookMaker batch paramétré](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/SemanticKernel-10b-NotebookMaker-Batch-Parameterized-Python.ipynb) · [Code Interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-07-Code_Interpreter-Python.ipynb)
 
 **Références** : [Jupyter nbclient](https://nbclient.readthedocs.io/) · [nbformat](https://nbformat.readthedocs.io/) · [OWASP — Insecure Output Handling](https://genai.owasp.org/llmrisk/llm052025-improper-output-handling/)
 
@@ -325,7 +325,7 @@ Construire un assistant de support qui répond aux questions couvertes et escala
 - **Extensions** : priorisation de file, apprentissage des frontières d'escalade, tickets ambigus arbitrés.
 - **Faisabilité** : corpus public ou tickets synthétiques ; API texte ; budget cible inférieur à 10 €. Plan B : intentions scriptées.
 
-**CoursIA** : [Mesurer la dérive d'un Copilot](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Plateformes-Conversationnelles/AI-Engine-WordPress/03-Functional/03-1-Chatbots/mesurer-la-derive-dun-copilot.ipynb) · [Production Patterns](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/09_Production_Patterns.ipynb) · [Structured Outputs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Mesurer la dérive d'un Copilot](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Plateformes-Conversationnelles/AI-Engine-WordPress/03-Functional/03-1-Chatbots/mesurer-la-derive-dun-copilot.ipynb) · [Production Patterns](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-09-Production_Patterns-Python.ipynb) · [Structured Outputs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Banking77](https://huggingface.co/datasets/PolyAI/banking77) · [Rasa — Fallback and Human Handoff](https://legacy-docs-oss.rasa.com/docs/rasa/fallback-handoff/) · [Bot Framework — Human Handoff](https://learn.microsoft.com/en-us/azure/bot-service/bot-service-design-pattern-handoff-human)
 
@@ -342,7 +342,7 @@ Créer des analyseurs Roslyn qui interdisent des motifs dangereux ou non conform
 - **Extensions** : taint analysis, configuration par politique, boucle de réparation LLM.
 - **Faisabilité** : .NET uniquement, API facultative, aucun GPU ; budget cible inférieur à 5 €. Plan B : corpus synthétique versionné.
 
-**CoursIA** : [Roslyn Code Guardrails](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Vibe-Coding/analyzers/Roslyn-Code-Guardrails.ipynb) · [Aspire GardeFous Roslyn](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Integrations-DotNet/Aspire/06-Aspire-GardeFous-Roslyn.ipynb) · [CSharpRepl Live Patching](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Vibe-Coding/docs/CSharpRepl-Live-Patching.ipynb)
+**CoursIA** : [Roslyn Code Guardrails](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Vibe-Coding/analyzers/Vibe-01-Roslyn-Code-Guardrails-CSharp.ipynb) · [Aspire GardeFous Roslyn](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Integrations-DotNet/Aspire/06-Aspire-GardeFous-Roslyn.ipynb) · [CSharpRepl Live Patching](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Integrations-DotNet/CSharpRepl/CSharpRepl-Live-Patching.ipynb)
 
 **Références** : [Roslyn analyzers](https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/tutorials/how-to-write-csharp-analyzer-code-fix) · [Microsoft.CodeAnalysis.Testing](https://www.nuget.org/packages/Microsoft.CodeAnalysis.Analyzer.Testing/) · [CWE Top 25](https://cwe.mitre.org/top25/)
 
@@ -359,7 +359,7 @@ Mesurer l'effet d'un assistant de code sur des tâches comparables, avec et sans
 - **Extensions** : novices/experts, types de prompts, maintenance différée.
 - **Faisabilité** : petits dépôts jetables et budget de tours borné. Plan B : traces enregistrées complétées par des runs automatisés.
 
-**CoursIA** : [Claude CLI Bases](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Vibe-Coding/Claude-Code/notebooks/01-Claude-CLI-Bases.ipynb) · [Claude CLI Sessions](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Vibe-Coding/Claude-Code/notebooks/02-Claude-CLI-Sessions.ipynb)
+**CoursIA** : [Claude CLI Bases](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Vibe-Coding/Claude-Code/notebooks/Vibe-01-Claude-CLI-Bases-Python.ipynb) · [Claude CLI Sessions](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Vibe-Coding/Claude-Code/notebooks/Vibe-02-Claude-CLI-Sessions-Python.ipynb)
 
 **Références** : [METR — Early-2025 AI Coding Study](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) · [SWE-bench](https://www.swebench.com/) · [SPACE framework](https://queue.acm.org/detail.cfm?id=3454124)
 
@@ -397,7 +397,7 @@ Comparer métadonnées de provenance, watermarking et classifieurs sur des conte
 - **Extensions** : chaîne de provenance, attaques adaptatives, interface d'inspection.
 - **Faisabilité** : contenus synthétiques et publics uniquement ; GPU non requis. Plan B : caractéristiques pré-calculées.
 
-**CoursIA** : [Production Integration](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/04-Applications/04-3-Production-Integration.ipynb) · [Evaluating Generated Text](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/22_Evaluating_Generated_Text.ipynb)
+**CoursIA** : [Production Integration](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/04-Applications/Image-04-3-Production-Integration-Python.ipynb) · [Evaluating Generated Text](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-22-Evaluating_Generated_Text-Python.ipynb)
 
 **Références** : [C2PA Specification](https://c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html) · [SynthID](https://deepmind.google/technologies/synthid/) · [NIST GenAI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence)
 
@@ -414,7 +414,7 @@ Définir une politique de réponse, l'appliquer par prompt ou filtre puis mesure
 - **Extensions** : critiques multiples, politiques par domaine, tests multilingues.
 - **Faisabilité** : outils simulés et API texte ; budget inférieur à 10 €. Plan B : modèle local.
 
-**CoursIA** : [Prompt Security Red Team](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/09b_Prompt_Security_RedTeam.ipynb) · [Production Patterns](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/09_Production_Patterns.ipynb)
+**CoursIA** : [Prompt Security Red Team](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/09b_Prompt_Security_RedTeam.ipynb) · [Production Patterns](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-09-Production_Patterns-Python.ipynb)
 
 **Références** : [Constitutional AI](https://arxiv.org/abs/2212.08073) · [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) · [OWASP GenAI](https://genai.owasp.org/)
 
@@ -431,7 +431,7 @@ Répondre à des questions sur tableaux et graphiques en produisant calculs, vis
 - **Extensions** : images de graphiques, détection d'anomalies, questions interactives.
 - **Faisabilité** : Python/pandas en sandbox ; GPU inutile. Plan B : requêtes et graphiques prédéfinis.
 
-**CoursIA** : [Code Interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/07_Code_Interpreter.ipynb) · [Semantic Kernel Multimodal](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/07-SemanticKernel-MultiModal.ipynb)
+**CoursIA** : [Code Interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-07-Code_Interpreter-Python.ipynb) · [Semantic Kernel Multimodal](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/SemanticKernel-07-MultiModal-Python.ipynb)
 
 **Références** : [Pandas](https://pandas.pydata.org/docs/) · [Vega-Lite](https://vega.github.io/vega-lite/) · [ChartQA](https://arxiv.org/abs/2203.10244)
 
@@ -448,7 +448,7 @@ Transformer une hypothèse et un protocole structuré en expérience exécutable
 - **Extensions** : seeds multiples, provenance des données, génération de contre-expériences.
 - **Faisabilité** : expériences synthétiques courtes ; aucun GPU. Plan B : templates paramétrés sans génération libre.
 
-**CoursIA** : [NotebookMaker](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/10-SemanticKernel-NotebookMaker.ipynb) · [Evaluating Generated Text](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/22_Evaluating_Generated_Text.ipynb)
+**CoursIA** : [NotebookMaker](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/SemanticKernel-10-NotebookMaker-Python.ipynb) · [Evaluating Generated Text](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-22-Evaluating_Generated_Text-Python.ipynb)
 
 **Références** : [ACM Artifact Review and Badging](https://www.acm.org/publications/policies/artifact-review-and-badging-current) · [SciPy](https://docs.scipy.org/doc/scipy/) · [Jupyter Reproducible Research](https://jupyter.org/)
 
@@ -465,7 +465,7 @@ Générer des données tabulaires synthétiques et mesurer simultanément utilit
 - **Extensions** : confidentialité différentielle, attributs rares, audit par sous-groupes.
 - **Faisabilité** : données publiques ou artificielles uniquement ; GPU inutile. Plan B : générateurs statistiques.
 
-**CoursIA** : [Structured Outputs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Supervised Fine-Tuning](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/FineTuning/FT-03-Supervised-FineTuning-SFT-Python.ipynb)
+**CoursIA** : [Structured Outputs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Supervised Fine-Tuning](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/FineTuning/FT-03-Supervised-FineTuning-SFT-Python.ipynb)
 
 **Références** : [NIST Privacy Framework](https://www.nist.gov/privacy-framework) · [Membership Inference Attacks](https://arxiv.org/abs/1610.05820) · [SDMetrics](https://docs.sdv.dev/sdmetrics/)
 
@@ -482,7 +482,7 @@ Adapter explications et exercices à un modèle explicite de maîtrise, sans se 
 - **Extensions** : oubli espacé, plusieurs stratégies, accessibilité.
 - **Faisabilité** : contenu public et données synthétiques ; étude humaine facultative et consentie. Plan B : apprenants simulés.
 
-**CoursIA** : [Educational Content Generation](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/04-Applications/04-1-Educational-Content-Generation.ipynb) · [NotebookMaker](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/10-SemanticKernel-NotebookMaker.ipynb)
+**CoursIA** : [Educational Content Generation](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/04-Applications/Image-04-1-Educational-Content-Generation-Python.ipynb) · [NotebookMaker](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/SemanticKernel-10-NotebookMaker-Python.ipynb)
 
 **Références** : [Knowledge Tracing](https://dl.acm.org/doi/10.5555/1161135.1161179) · [UNESCO guidance for generative AI in education](https://unesdoc.unesco.org/ark:/48223/pf0000386693) · [Bloom's taxonomy](https://cft.vanderbilt.edu/guides-sub-pages/blooms-taxonomy/)
 
@@ -501,7 +501,7 @@ Adapter un petit modèle à une tâche structurée et prouver que le gain ne vie
 - **Extensions** : comparaison RAG, quantification, autre taille de modèle.
 - **Faisabilité** : Colab ou GPU partagé, petit modèle uniquement ; budget cible inférieur à 10 € ; aucun GPU requis pour la démo si l'adapter est sauvegardé. Plan B : entraînement très réduit.
 
-**CoursIA** : [QLoRA Quantization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/FineTuning/FT-02-QLoRA-Quantization-Python.ipynb) · [Supervised Fine-Tuning](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/FineTuning/FT-03-Supervised-FineTuning-SFT-Python.ipynb) · [LoRA Fine-Tuning](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/21_LoRA_FineTuning.ipynb)
+**CoursIA** : [QLoRA Quantization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/FineTuning/FT-02-QLoRA-Quantization-Python.ipynb) · [Supervised Fine-Tuning](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/FineTuning/FT-03-Supervised-FineTuning-SFT-Python.ipynb) · [LoRA Fine-Tuning](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-21-LoRA_FineTuning-Python.ipynb)
 
 **Références** : [QLoRA](https://arxiv.org/abs/2305.14314) · [PEFT](https://huggingface.co/docs/peft/) · [Data Contamination in LLMs](https://arxiv.org/abs/2311.04850)
 
@@ -518,7 +518,7 @@ Comparer LLamaSharp, ONNX Runtime GenAI ou TensorSharp à une API cloud sur une 
 - **Extensions** : quantifications multiples, batching, streaming.
 - **Faisabilité** : modèles compacts ; CPU accepté ; budget cloud de comparaison inférieur à 8 €. Plan B : GGUF très quantifié et sous-échantillon.
 
-**CoursIA** : [Inference Mechanics](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/10b_Inference_Mechanics.ipynb) · [Bake-off .NET TensorSharp / ORT GenAI](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/10d_TensorSharp_DotNet_Inference.ipynb) · [Quantization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/11_Quantization.ipynb)
+**CoursIA** : [Inference Mechanics](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-10b-Inference_Mechanics-Python.ipynb) · [Bake-off .NET TensorSharp / ORT GenAI](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-10d-TensorSharp_DotNet_Inference-CSharp.ipynb) · [Quantization](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-11-Quantization-Python.ipynb)
 
 **Références** : [LLamaSharp](https://github.com/SciSharp/LLamaSharp) · [ONNX Runtime GenAI](https://onnxruntime.ai/docs/genai/) · [llama.cpp](https://github.com/ggml-org/llama.cpp)
 
@@ -535,7 +535,7 @@ Comparer LLamaSharp, ONNX Runtime GenAI ou TensorSharp à une API cloud sur une 
 - **Extensions** : sélection adaptative du budget, self-consistency pondérée.
 - **Faisabilité** : très consommateur de tokens ; budget dur de 20 € et petites séries pilotes. Plan B : modèle local ou résultats mis en cache.
 
-**CoursIA** : [Tree of Thoughts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/15_Tree_of_Thoughts_Search.ipynb) · [Scaling Test-Time Compute](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/16_Scaling_Test_Time_Compute.ipynb) · [Native Reasoning vs Scaling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/17_Native_Reasoning_vs_Scaling.ipynb)
+**CoursIA** : [Tree of Thoughts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-15-Tree_of_Thoughts_Search-Python.ipynb) · [Scaling Test-Time Compute](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-16-Scaling_Test_Time_Compute-Python.ipynb) · [Native Reasoning vs Scaling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-17-Native_Reasoning_vs_Scaling-Python.ipynb)
 
 **Références** : [Tree of Thoughts](https://arxiv.org/abs/2305.10601) · [Self-Consistency](https://arxiv.org/abs/2203.11171) · [Scaling LLM Test-Time Compute](https://arxiv.org/abs/2408.03314)
 
@@ -571,7 +571,7 @@ Un atelier reçoit ses commandes en texte libre : machines, durées, ordre des o
 - **Extensions** : Dates de livraison et pénalités de retard ; commande modifiée en cours de route ; explication du goulot d'étranglement.
 - **Faisabilité** : OR-Tools sur CPU ; API texte ou modèle local ; budget cible inférieur à 8 €. Plan B : propositions du modèle figées, solveur et vérificateur exécutables sans réseau.
 
-**CoursIA** : [Job-shop scheduling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-04-JobShopScheduling-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [CSP et ordonnancement](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-4-Scheduling.ipynb)
+**CoursIA** : [Job-shop scheduling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-04-JobShopScheduling-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [CSP et ordonnancement](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-04-Scheduling-Python.ipynb)
 
 **Références** : [OR-Tools — Job shop](https://developers.google.com/optimization/scheduling/job_shop) · [NL4Opt](https://arxiv.org/abs/2303.08233) · [OptiMUS](https://arxiv.org/abs/2310.06116)
 
@@ -588,7 +588,7 @@ Dire qu'une grille n'a pas de solution est facile ; dire pourquoi, en citant le 
 - **Extensions** : Explication pas à pas ; grilles de Sudoku ; plusieurs noyaux pour la même grille.
 - **Faisabilité** : Z3 sur CPU ; grilles 4×4 à 6×6 ; budget cible inférieur à 5 €. Plan B : lot de sorties figées livré avec les entrées et le vérificateur.
 
-**CoursIA** : [Z3 — Unsat cores](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13-UnsatCores-Python.ipynb) · [Z3 — Noyaux minimaux](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Z3 — Unsat cores](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13-UnsatCores-Python.ipynb) · [Z3 — Noyaux minimaux](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Z3 Guide](https://microsoft.github.io/z3guide/) · [Explications pas à pas de CSP](https://arxiv.org/abs/2006.06343) · [Calcul de sous-ensembles minimaux insatisfaisables](https://doi.org/10.1007/s10817-007-9084-z)
 
@@ -605,7 +605,7 @@ Une bonne définition de mots croisés désigne un mot sans le donner. Sur un le
 - **Extensions** : Niveaux de difficulté ; définitions à double sens ; grille générée en même temps que les définitions.
 - **Faisabilité** : CP-SAT sur CPU ; lexique libre de droits ; budget cible inférieur à 8 €. Plan B : définitions figées et solveur local.
 
-**CoursIA** : [Mots croisés en CSP](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-16-Crossword-CSP-Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Mots croisés en CSP](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-16-Crossword-CSP-Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Automated Crossword Solving](https://arxiv.org/abs/2205.09665) · [Dr.Fill](https://arxiv.org/abs/1401.4597) · [OR-Tools — CP-SAT](https://developers.google.com/optimization/cp/cp_solver)
 
@@ -622,7 +622,7 @@ Un règlement de prêt de matériel décrit des états et des transitions sans j
 - **Extensions** : Apprentissage actif de l'automate par requêtes ; export SCXML ; gardes portant sur des données.
 - **Faisabilité** : Python pur ; API texte ou modèle local ; budget cible inférieur à 5 €. Plan B : sorties figées et vérificateur local.
 
-**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Décodage contraint](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03c_Constrained_Decoding_Python.ipynb) · [Apprentissage actif d'automates](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SymbolicLearning/SL-10-ActiveAutomataLearning.ipynb)
+**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Décodage contraint](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03c-Constrained_Decoding-Python.ipynb) · [Apprentissage actif d'automates](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ApprentissageSymbolique/SL-10-ActiveAutomataLearning-Python.ipynb)
 
 **Références** : [W3C — SCXML](https://www.w3.org/TR/scxml/) · [Génération guidée efficace](https://arxiv.org/abs/2307.09702) · [Stately — XState](https://stately.ai/docs)
 
@@ -639,7 +639,7 @@ Deux règles tarifaires semblent équivalentes. Au lieu de demander au modèle s
 - **Extensions** : Recherche du contre-exemple par Z3 ; règles à seuils ; réduction automatique du contre-exemple.
 - **Faisabilité** : Python pur ; GPU inutile ; budget cible inférieur à 5 €. Plan B : lot de propositions figées, interpréteur local.
 
-**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Z3 — Introduction](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-01-Introduction-Python.ipynb)
+**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Z3 — Introduction](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-01-Introduction-Python.ipynb)
 
 **Références** : [Hypothesis](https://hypothesis.readthedocs.io/) · [QuickCheck](https://doi.org/10.1145/351240.351266) · [Z3 Guide](https://microsoft.github.io/z3guide/)
 
@@ -656,7 +656,7 @@ Douze règlements fictifs décrivent qui peut occuper quel créneau. Le modèle 
 - **Extensions** : Préférences en plus des interdictions ; règlements contradictoires ; passage à une semaine entière.
 - **Faisabilité** : CP-SAT ou énumération en Python ; budget cible inférieur à 5 €. Plan B : sorties figées et vérificateur local.
 
-**CoursIA** : [Emplois du temps](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-05-Timetabling-Python.ipynb) · [Planning infirmier](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-03-NurseScheduling-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Emplois du temps](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-05-Timetabling-Python.ipynb) · [Planning infirmier](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-03-NurseScheduling-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [OR-Tools — Employee scheduling](https://developers.google.com/optimization/scheduling/employee_scheduling) · [Logic-LM](https://arxiv.org/abs/2305.12295) · [NL4Opt](https://arxiv.org/abs/2303.08233)
 
@@ -673,7 +673,7 @@ Une énigme de déduction à quatre personnages n'est réussie que si ses indice
 - **Extensions** : Difficulté mesurée par le nombre d'étapes de déduction ; indices négatifs ; énigme d'Einstein complète.
 - **Faisabilité** : Python ou Z3 sur CPU ; budget cible inférieur à 5 €. Plan B : lot d'indices figés et énumérateur local.
 
-**CoursIA** : [Z3 — Énigme d'Einstein](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-09-Enigme-Einstein-Python.ipynb) · [CSP — Fondamentaux](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-1-Fundamentals.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Z3 — Énigme d'Einstein](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-09-Enigme-Einstein-Python.ipynb) · [CSP — Fondamentaux](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-01-Fundamentals-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [SatLM](https://arxiv.org/abs/2305.09656) · [Logic-LM](https://arxiv.org/abs/2305.12295) · [Z3 Guide](https://microsoft.github.io/z3guide/)
 
@@ -690,7 +690,7 @@ Un solveur remplit une grille en quelques millisecondes mais n'apprend rien à u
 - **Extensions** : Choix du coup le plus simple à expliquer ; tutorat adaptatif ; comparaison à un modèle de raisonnement.
 - **Faisabilité** : Moteur de stratégies sur CPU ; budget cible inférieur à 8 €. Plan B : explications figées et moteur local.
 
-**CoursIA** : [Sudoku par LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Sudoku/Sudoku-17-LLM-Python.ipynb) · [Stratégies humaines](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Sudoku/Sudoku-08-HumanStrategies-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Sudoku par LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Sudoku/Sudoku-17-LLM-Python.ipynb) · [Stratégies humaines](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Sudoku/Sudoku-08-HumanStrategies-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Norvig — Solving Every Sudoku Puzzle](https://norvig.com/sudoku.html) · [Explications pas à pas de CSP](https://arxiv.org/abs/2006.06343) · [Recurrent Relational Networks](https://arxiv.org/abs/1711.08028)
 
@@ -724,7 +724,7 @@ Un picross est une image cachée derrière des indices. On part d'un prompt, on 
 - **Extensions** : Picross en couleurs ; difficulté mesurée par les techniques nécessaires ; série thématique cohérente.
 - **Faisabilité** : Génération par API ou modèle local léger ; budget cible inférieur à 10 €. Plan B : banque d'images libres déjà générées, solveur local.
 
-**CoursIA** : [Picross](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-11-Picross-Python.ipynb) · [SDXL Turbo](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/01-4-Forge-SD-XL-Turbo.ipynb) · [Opérations d'image de base](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/01-3-Basic-Image-Operations.ipynb)
+**CoursIA** : [Picross](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-11-Picross-Python.ipynb) · [SDXL Turbo](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/Image-01-4-Generation-Image-Locale-Forge-Python.ipynb) · [Opérations d'image de base](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Image/01-Foundation/Image-01-3-Basic-Image-Operations-Python.ipynb)
 
 **Références** : [Survey of Paint-by-Number Puzzle Solvers](https://webpbn.com/survey/) · [Latent Diffusion Models](https://arxiv.org/abs/2112.10752) · [scikit-image — Thresholding](https://scikit-image.org/docs/stable/auto_examples/segmentation/plot_thresholding.html)
 
@@ -741,7 +741,7 @@ Un niveau généré peut être joli et impossible à finir. Le projet combine un
 - **Extensions** : Courbe de difficulté sur dix niveaux ; récit qui relie les niveaux ; test par des joueurs.
 - **Faisabilité** : Python sur CPU ; budget cible inférieur à 5 €. Plan B : consignes déjà traduites en paramètres, génération et preuve locales.
 
-**CoursIA** : [Génération procédurale WFC](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-19-ProceduralGeneration-WFC-Python.ipynb) · [Rush Hour et A*](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-33-RushHour-Admissible-Astar-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Génération procédurale WFC](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-19-ProceduralGeneration-WFC-Python.ipynb) · [Rush Hour et A*](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-25-RushHour-Admissible-Astar-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse) · [PCGML](https://arxiv.org/abs/1702.00539) · [Level Generation Through LLMs](https://arxiv.org/abs/2302.05817) · [MarioGPT](https://arxiv.org/abs/2302.05981)
 
@@ -758,7 +758,7 @@ A* ne garantit le plus court chemin que si son heuristique ne surestime jamais. 
 - **Extensions** : Boucle d'amélioration à partir des contre-exemples ; bases de motifs ; recherche évolutionnaire de programmes.
 - **Faisabilité** : Python sur CPU ; budget cible inférieur à 8 €. Plan B : heuristiques générées figées, audit local.
 
-**CoursIA** : [Taquin et A* admissible](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-34-15Puzzle-Admissible-Astar-Python.ipynb) · [Rush Hour et A* admissible](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-33-RushHour-Admissible-Astar-Python.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/07_Code_Interpreter.ipynb)
+**CoursIA** : [Taquin et A* admissible](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-26-15Puzzle-Admissible-Astar-Python.ipynb) · [Rush Hour et A* admissible](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-25-RushHour-Admissible-Astar-Python.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-07-Code_Interpreter-Python.ipynb)
 
 **Références** : [FunSearch](https://doi.org/10.1038/s41586-023-06924-6) · [Evolution of Heuristics](https://arxiv.org/abs/2401.02051) · [AIMA](https://aima.cs.berkeley.edu/)
 
@@ -775,7 +775,7 @@ Un responsable décrit ses livraisons par message : adresses, créneaux, capacit
 - **Extensions** : Fenêtres horaires ; modification en cours de journée ; comparaison à une métaheuristique.
 - **Faisabilité** : OR-Tools sur CPU ; distances synthétiques ; budget cible inférieur à 8 €. Plan B : extractions figées, solveur local.
 
-**CoursIA** : [Tournées de véhicules](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-17-VRP-Logistics-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Tournées de véhicules](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-17-VRP-Logistics-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [OR-Tools — Vehicle routing](https://developers.google.com/optimization/routing/vrp) · [NL4Opt](https://arxiv.org/abs/2303.08233) · [Attention, Learn to Solve Routing Problems!](https://arxiv.org/abs/1803.08475)
 
@@ -792,7 +792,7 @@ Un responsable décrit ses livraisons par message : adresses, créneaux, capacit
 - **Extensions** : Optimisation du coût ; préférences pondérées ; dialogue de relâchement en plusieurs tours.
 - **Faisabilité** : Z3 sur CPU ; données fictives uniquement, aucun conseil médical ; budget cible inférieur à 5 €. Plan B : traductions figées, solveur local.
 
-**CoursIA** : [Z3 — Meal planner](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-16-Meal-Planner-Python.ipynb) · [Z3 — Capstone patient](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-16c-Meal-Planner-Patient-Capstone-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb)
+**CoursIA** : [Z3 — Meal planner](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-16-Meal-Planner-Python.ipynb) · [Z3 — Capstone patient](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-16c-Meal-Planner-Patient-Capstone-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb)
 
 **Références** : [Z3 Guide](https://microsoft.github.io/z3guide/) · [SatLM](https://arxiv.org/abs/2305.09656) · [Logic-LM](https://arxiv.org/abs/2305.12295)
 
@@ -811,7 +811,7 @@ Un compte rendu de mesures mélange mètres et pieds, minutes et heures. Le mod�
 - **Extensions** : Unités composées (km/h, kWh) ; chiffres significatifs ; tableaux à unités mixtes.
 - **Faisabilité** : Python avec Pint ; API texte ou modèle local ; budget cible inférieur à 3 €. Plan B : sorties figées et vérificateur local.
 
-**CoursIA** : [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/07_Code_Interpreter.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-07-Code_Interpreter-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Pint](https://pint.readthedocs.io/) · [BIPM — Brochure SI](https://www.bipm.org/en/publications/si-brochure) · [PAL](https://arxiv.org/abs/2211.10435)
 
@@ -828,7 +828,7 @@ Une notice d'assemblage est un ordre partiel mis en phrases : on ne visse pas un
 - **Extensions** : Étapes parallélisables pour deux personnes ; outils requis ; notice illustrée.
 - **Faisabilité** : Python avec NetworkX ; budget cible inférieur à 3 €. Plan B : sorties figées et analyseur local.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Bases de PDDL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/01-Foundation/Planners-02-PDDL-Basics-Python.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Bases de PDDL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/01-Foundation/Planners-02-PDDL-Basics-Python.ipynb)
 
 **Références** : [NetworkX — DAG](https://networkx.org/documentation/stable/reference/algorithms/dag.html) · [proScript](https://arxiv.org/abs/2104.08251) · [Python — graphlib](https://docs.python.org/3/library/graphlib.html)
 
@@ -845,7 +845,7 @@ Une notice d'assemblage est un ordre partiel mis en phrases : on ne visse pas un
 - **Extensions** : Questions contrefactuelles ; graphe à découvrir ; explication du biais en une phrase vérifiable.
 - **Faisabilité** : DoWhy ou PyMC sur CPU ; budget cible inférieur à 8 €. Plan B : réponses figées, moteur causal local.
 
-**CoursIA** : [Inférence causale avec PyMC](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/PyMC/PyMC-05-Causal-Inference.ipynb) · [Calcul do](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-01-Calcul-Do-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb)
+**CoursIA** : [Inférence causale avec PyMC](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/PyMC/PyMC-05-Causal-Inference.ipynb) · [Calcul do](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-01-Calcul-Do-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb)
 
 **Références** : [CLadder](https://arxiv.org/abs/2312.04350) · [Corr2Cause](https://arxiv.org/abs/2306.05836) · [DoWhy](https://www.pywhy.org/dowhy/)
 
@@ -862,7 +862,7 @@ Un bulletin de prévision transforme des intervalles en phrases. « La fréquent
 - **Extensions** : Échelle verbale du GIEC ; lecteurs testés sur leur compréhension ; prévisions conformes.
 - **Faisabilité** : Python sur CPU ; budget cible inférieur à 3 €. Plan B : bulletins figés et extracteur local.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Séries temporelles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ML.Net/ML-05-TimeSeries-Python.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Séries temporelles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ML.Net/ML-05-TimeSeries-Python.ipynb)
 
 **Références** : [Teaching Models to Express Their Uncertainty in Words](https://arxiv.org/abs/2205.14334) · [Just Ask for Calibration](https://arxiv.org/abs/2305.14975) · [Introduction à la prédiction conforme](https://arxiv.org/abs/2107.07511)
 
@@ -879,7 +879,7 @@ Une synthèse de tableau compare des taux sans dire sur combien de personnes ils
 - **Extensions** : Recommandation d'une stratification ; données réelles publiques ; graphique associé.
 - **Faisabilité** : pandas sur CPU ; budget cible inférieur à 3 €. Plan B : synthèses figées et vérificateur local.
 
-**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Échelle de Pearl](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-00-Echelle-de-Pearl-Intro-Python.ipynb)
+**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Échelle de Pearl](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-00-Echelle-de-Pearl-Intro-Python.ipynb)
 
 **Références** : [Stanford Encyclopedia — Simpson's Paradox](https://plato.stanford.edu/entries/paradox-simpson/) · [TabFact](https://arxiv.org/abs/1909.02164) · [pandas — Group by](https://pandas.pydata.org/docs/user_guide/groupby.html)
 
@@ -896,7 +896,7 @@ Dans un petit simulateur de files d'attente, le modèle prédit l'effet d'un cha
 - **Extensions** : Deux paramètres modifiés à la fois ; effet non monotone près de la saturation ; question du type « et si on n'avait rien changé ».
 - **Faisabilité** : SimPy sur CPU ; budget cible inférieur à 5 €. Plan B : réponses figées et simulateur local.
 
-**CoursIA** : [Échelle de Pearl](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-00-Echelle-de-Pearl-Intro-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb)
+**CoursIA** : [Échelle de Pearl](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-00-Echelle-de-Pearl-Intro-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb)
 
 **Références** : [SimPy](https://simpy.readthedocs.io/) · [Causal Reasoning and Large Language Models](https://arxiv.org/abs/2305.00050) · [CLadder](https://arxiv.org/abs/2312.04350)
 
@@ -913,7 +913,7 @@ Une personne raconte un choix difficile : accepter une offre, attendre une infor
 - **Extensions** : Attitude face au risque ; décision séquentielle ; explication de la valeur de l'information en français.
 - **Faisabilité** : PyMC ou calcul direct sur CPU ; cas fictifs uniquement ; budget cible inférieur à 8 €. Plan B : réseaux figés, moteur local.
 
-**CoursIA** : [Réseaux de décision](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/DecisionTheory/DecPyMC/DecPyMC-04-Decision-Networks.ipynb) · [Valeur de l'information](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/DecisionTheory/DecPyMC/DecPyMC-05-Value-Information.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Réseaux de décision](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/DecisionTheory/DecPyMC/DecPyMC-04-Decision-Networks-Python.ipynb) · [Valeur de l'information](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/DecisionTheory/DecPyMC/DecPyMC-05-Value-Information-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Eliciting Human Preferences with Language Models](https://arxiv.org/abs/2310.11589) · [Stanford Encyclopedia — Decision Theory](https://plato.stanford.edu/entries/decision-theory/) · [PyMC](https://www.pymc.io/)
 
@@ -930,7 +930,7 @@ Un modèle propose une hypothèse causale sur une situation sociale simulée (un
 - **Extensions** : Second scénario ; comparaison à des hypothèses humaines ; analyse de sensibilité à un facteur de confusion.
 - **Faisabilité** : DoWhy sur CPU ; simulations courtes ; budget cible inférieur à 15 €. Plan B : transcriptions de simulation figées, estimation locale.
 
-**CoursIA** : [Science sociale automatisée](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-10-Science-Sociale-Automatisee-Python.ipynb) · [DoWhy — Estimand et intervention](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-02-DoWhy-Estimand-Intervention-Python.ipynb) · [Agents génératifs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/24_Generative_Agents_MiniMonde.ipynb)
+**CoursIA** : [Science sociale automatisée](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-10-Science-Sociale-Automatisee-Python.ipynb) · [DoWhy — Estimand et intervention](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Causalite/Causalite-02-DoWhy-Estimand-Intervention-Python.ipynb) · [Agents génératifs](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-24-Generative_Agents_MiniMonde-Python.ipynb)
 
 **Références** : [Automated Social Science](https://arxiv.org/abs/2404.11794) · [DoWhy](https://www.pywhy.org/dowhy/) · [Generative Agents](https://arxiv.org/abs/2304.03442)
 
@@ -947,7 +947,7 @@ Décrire un problème en français et obtenir le modèle bayésien correspondant
 - **Extensions** : Boucle de correction à partir des diagnostics ; choix des lois a priori justifié ; comparaison de modèles.
 - **Faisabilité** : PyMC sur CPU, modèles de petite taille ; budget cible inférieur à 8 €. Plan B : programmes générés figés, échantillonnage local.
 
-**CoursIA** : [Réseaux bayésiens avec PyMC](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/PyMC/PyMC-04-Bayesian-Networks.ipynb) · [Débogage PyMC](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/PyMC/PyMC-02b-Debugging-Python.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/07_Code_Interpreter.ipynb)
+**CoursIA** : [Réseaux bayésiens avec PyMC](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/PyMC/PyMC-04-Bayesian-Networks.ipynb) · [Débogage PyMC](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/PyMC/PyMC-02b-Debugging-Python.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-07-Code_Interpreter-Python.ipynb)
 
 **Références** : [From Word Models to World Models](https://arxiv.org/abs/2306.12672) · [Bayesian Workflow](https://arxiv.org/abs/2011.01808) · [ArviZ](https://python.arviz.org/)
 
@@ -966,7 +966,7 @@ Réécrire une consigne en langage facile à lire raccourcit les phrases et effa
 - **Extensions** : Relecture par des lecteurs ; pictogrammes ; consignes à exceptions emboîtées.
 - **Faisabilité** : API texte ou modèle local ; budget cible inférieur à 3 €. Plan B : réécritures figées, évaluation locale.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Évaluer un texte généré](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/22_Evaluating_Generated_Text.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Évaluer un texte généré](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-22-Evaluating_Generated_Text-Python.ipynb)
 
 **Références** : [Inclusion Europe — Easy-to-read](https://www.inclusion-europe.eu/easy-to-read/) · [SARI](https://aclanthology.org/Q16-1029/) · [Evaluating Factuality in Text Simplification](https://arxiv.org/abs/2204.07562)
 
@@ -983,7 +983,7 @@ Un lecteur d'écran lit un tableau case après case. Avec des en-têtes imbriqu�
 - **Extensions** : Synthèse vocale et test d'écoute ; cellules fusionnées ; résumé avant le détail.
 - **Faisabilité** : API texte ou modèle local ; budget cible inférieur à 3 €. Plan B : descriptions figées, questionnaire local.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Synthèse vocale locale](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/01-5-Kokoro-TTS-Local.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Synthèse vocale locale](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/Audio-01-5-TTS-Local-ONNX-Python.ipynb)
 
 **Références** : [W3C WAI — Tables Tutorial](https://www.w3.org/WAI/tutorials/tables/) · [ToTTo](https://arxiv.org/abs/2004.14373) · [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 
@@ -1000,7 +1000,7 @@ La bonne description d'un graphique dépend de ce que le lecteur veut en faire :
 - **Extensions** : Description à plusieurs niveaux de détail ; graphiques réels ; modèle de vision comparé à la génération depuis les données.
 - **Faisabilité** : API vision ou génération depuis les données ; budget cible inférieur à 8 €. Plan B : descriptions figées produites depuis les données.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Semantic Kernel multimodal](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/07-SemanticKernel-MultiModal.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Semantic Kernel multimodal](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/SemanticKernel/SemanticKernel-07-MultiModal-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [W3C WAI — Alt Decision Tree](https://www.w3.org/WAI/tutorials/images/decision-tree/) · [VisText](https://arxiv.org/abs/2307.05356) · [Four-Level Model of Semantic Content](https://arxiv.org/abs/2110.04406)
 
@@ -1017,7 +1017,7 @@ Une consigne spatiale (« avance de deux cases, puis à gauche ») se vérifie e
 - **Extensions** : Aller-retour par une troisième langue ; consignes relatives à un repère ; écriture d'une consigne robuste dès le départ.
 - **Faisabilité** : API texte ou modèle local ; budget cible inférieur à 3 €. Plan B : traductions figées, interpréteur local.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Décodage contraint](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03c_Constrained_Decoding_Python.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Décodage contraint](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03c-Constrained_Decoding-Python.ipynb)
 
 **Références** : [BLEU](https://aclanthology.org/P02-1040/) · [COMET](https://arxiv.org/abs/2009.09025) · [Décodage à contraintes lexicales](https://arxiv.org/abs/1804.06609)
 
@@ -1036,7 +1036,7 @@ Entre deux versions d'un règlement, certaines lignes bougent sans rien changer 
 - **Extensions** : Format Keep a Changelog ; changements qui cassent la compatibilité ; notes pour deux publics.
 - **Faisabilité** : Python avec difflib ; budget cible inférieur à 3 €. Plan B : notes figées, évaluation locale.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Évaluer un texte généré](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/22_Evaluating_Generated_Text.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Évaluer un texte généré](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-22-Evaluating_Generated_Text-Python.ipynb)
 
 **Références** : [Keep a Changelog](https://keepachangelog.com/) · [Semantic Versioning](https://semver.org/) · [Python — difflib](https://docs.python.org/3/library/difflib.html)
 
@@ -1053,7 +1053,7 @@ Devant un fichier, un LLM propose une recette : une suite de transformations cho
 - **Extensions** : Recette apprise par famille ; primitives ajoutées par l'équipe ; frontière de Pareto taille contre temps.
 - **Faisabilité** : Python sur CPU ; budget cible inférieur à 8 €. Plan B : recettes figées, décodeur et mesures exécutables sans réseau.
 
-**CoursIA** : [Recette neuro-symbolique](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Compression/Compression-05b-NeuroSymbolic-Recipe-Python.ipynb) · [Triage par LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Compression/Compression-07-Triage-LLM-Operations-Reelles-Python.ipynb) · [Codecs et Pareto](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Compression/Compression-04b-CodecsSOTA-Pareto-Python.ipynb)
+**CoursIA** : [Recette neuro-symbolique](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SciencesCalcul/Informatique/Compression/Compression-05b-NeuroSymbolic-Recipe-Python.ipynb) · [Triage par LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SciencesCalcul/Informatique/Compression/Compression-07-Triage-LLM-Operations-Reelles-Python.ipynb) · [Codecs et Pareto](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SciencesCalcul/Informatique/Compression/Compression-04b-CodecsSOTA-Pareto-Python.ipynb)
 
 **Références** : [Language Modeling Is Compression](https://arxiv.org/abs/2309.10668) · [Zstandard](https://meta.github.io/zstd/) · [Data Compression Explained](https://mattmahoney.net/dc/dce.html)
 
@@ -1070,7 +1070,7 @@ Dans une documentation, un renvoi peut rester cliquable et pointer vers le mauva
 - **Extensions** : Ancres stables générées ; détection des renvois devenus inutiles ; documentation réelle sous licence libre.
 - **Faisabilité** : BM25 ou embeddings locaux ; budget cible inférieur à 5 €. Plan B : réparations figées, vérification locale.
 
-**CoursIA** : [RAG moderne](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/05_RAG_Modern.ipynb) · [Recherche d'information TF-IDF et BM25](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/NLP/06-Recherche-Information-TFIDF-BM25.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [RAG moderne](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-05-RAG_Modern-Python.ipynb) · [Recherche d'information TF-IDF et BM25](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/NLP/06-Recherche-Information-TFIDF-BM25.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [W3C — Cool URIs don't change](https://www.w3.org/Provider/Style/URI) · [Dense Passage Retrieval](https://arxiv.org/abs/2004.04906) · [Sphinx — Cross-references](https://www.sphinx-doc.org/en/master/usage/referencing.html)
 
@@ -1087,7 +1087,7 @@ Pour tester un analyseur de dates, il faut des exemples qui passent par toutes s
 - **Extensions** : Exemples invalides ciblés ; génération guidée par la couverture manquante ; seconde grammaire jamais vue.
 - **Faisabilité** : Python avec coverage.py ; budget cible inférieur à 3 €. Plan B : exemples figés, mesure locale.
 
-**CoursIA** : [Décodage contraint](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03c_Constrained_Decoding_Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Grammaires et analyse CYK](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/NLP/04_PCFG_CYK_Parsing.ipynb)
+**CoursIA** : [Décodage contraint](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03c-Constrained_Decoding-Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Grammaires et analyse CYK](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/NLP/NLP-04-PCFG_CYK_Parsing-Python.ipynb)
 
 **Références** : [The Fuzzing Book](https://www.fuzzingbook.org/) · [Coverage.py](https://coverage.readthedocs.io/) · [Hypothesis](https://hypothesis.readthedocs.io/)
 
@@ -1104,7 +1104,7 @@ Deux relecteurs corrigent le même paragraphe chacun de leur côté. Fusionner �
 - **Extensions** : Trois relecteurs ; corrections de fond contre corrections de forme ; restitution sous forme de suivi des modifications.
 - **Faisabilité** : Python avec difflib ; budget cible inférieur à 3 €. Plan B : fusions figées, vérificateur local.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Évaluer un texte généré](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/22_Evaluating_Generated_Text.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Évaluer un texte généré](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-22-Evaluating_Generated_Text-Python.ipynb)
 
 **Références** : [A Formal Investigation of Diff3](https://doi.org/10.1007/978-3-540-77050-3_40) · [MergeBERT](https://arxiv.org/abs/2109.00084) · [Git — git-merge](https://git-scm.com/docs/git-merge)
 
@@ -1121,7 +1121,7 @@ Un modèle qui prédit bien le prochain symbole permet de le coder en peu de bit
 - **Extensions** : Textes dans plusieurs langues ; effet de la quantification du modèle ; données non textuelles.
 - **Faisabilité** : Petit modèle local sur CPU ou GPU modeste ; budget nul possible. Plan B : probabilités précalculées et codeur local.
 
-**CoursIA** : [Compression par apprentissage](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Compression/Compression-05-MLCompression-Python.ipynb) · [Codage ANS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Compression/Compression-04-ANS-Python.ipynb) · [N-grammes et modèles de langue](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/NLP/02_NGrammes_Modeles_De_Langue.ipynb)
+**CoursIA** : [Compression par apprentissage](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SciencesCalcul/Informatique/Compression/Compression-05-MLCompression-Python.ipynb) · [Codage ANS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SciencesCalcul/Informatique/Compression/Compression-04-ANS-Python.ipynb) · [N-grammes et modèles de langue](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/NLP/NLP-02-NGrammes_Modeles_De_Langue-Python.ipynb)
 
 **Références** : [Language Modeling Is Compression](https://arxiv.org/abs/2309.10668) · [LLMZip](https://arxiv.org/abs/2306.04050) · [Asymmetric Numeral Systems](https://arxiv.org/abs/1311.2540) · [Hutter Prize](http://prize.hutter1.net/)
 
@@ -1138,7 +1138,7 @@ Devant un lot de fichiers hétérogènes, un agent choisit pour chacun le codec 
 - **Extensions** : Budget de temps imposé ; apprentissage à partir des décisions passées ; fichiers trompeurs (extension fausse).
 - **Faisabilité** : Python ou .NET ; codecs libres ; budget cible inférieur à 8 €. Plan B : décisions de l'agent figées, mesures rejouées localement.
 
-**CoursIA** : [Triage par LLM avec Semantic Kernel](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Compression/Compression-07b-Triage-LLM-Semantic-Kernel-Python.ipynb) · [Codecs et Pareto](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Compression/Compression-04b-CodecsSOTA-Pareto-Python.ipynb) · [Plugins Semantic Kernel](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/18_Semantic_Kernel_Plugins.ipynb)
+**CoursIA** : [Triage par LLM avec Semantic Kernel](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SciencesCalcul/Informatique/Compression/Compression-07b-Triage-LLM-Semantic-Kernel-Python.ipynb) · [Codecs et Pareto](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SciencesCalcul/Informatique/Compression/Compression-04b-CodecsSOTA-Pareto-Python.ipynb) · [Plugins Semantic Kernel](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-18-Semantic_Kernel_Plugins-Python.ipynb)
 
 **Références** : [Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/overview/) · [Zstandard](https://meta.github.io/zstd/) · [RFC 1951 — DEFLATE](https://www.rfc-editor.org/rfc/rfc1951) · [Large Text Compression Benchmark](https://mattmahoney.net/dc/text.html)
 
@@ -1155,7 +1155,7 @@ Une application à dix options ne peut pas être testée dans toutes ses combina
 - **Extensions** : Couverture des triplets ; contraintes entre options ; priorisation par risque.
 - **Faisabilité** : Python sur CPU ; budget cible inférieur à 5 €. Plan B : plans du modèle figés, audit local.
 
-**CoursIA** : [Tableaux couvrants](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part5-Frontieres/Frontieres-05-CoveringArrays-Guarantee-Audit-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb)
+**CoursIA** : [Tableaux couvrants](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part5-Frontieres/Frontieres-05-CoveringArrays-Guarantee-Audit-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb)
 
 **Références** : [NIST — Combinatorial Testing](https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software) · [Pairwise Testing](https://www.pairwise.org/) · [Hypothesis](https://hypothesis.readthedocs.io/)
 
@@ -1174,7 +1174,7 @@ Un récit à embranchements est un graphe : chaque choix change ce que le héros
 - **Extensions** : Illustration par passage ; fin cachée atteignable par un seul chemin ; personnage non joueur avec mémoire.
 - **Faisabilité** : API texte ou modèle local ; budget cible inférieur à 8 €. Plan B : passages figés, vérificateur de chemins local.
 
-**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Espace d'états](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/01-Foundation/Planners-03-State-Space-Python.ipynb)
+**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Espace d'états](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Planners/01-Foundation/Planners-03-State-Space-Python.ipynb)
 
 **Références** : [Twine](https://twinery.org/) · [Ink](https://www.inklestudios.com/ink/) · [Narrative Planning: Balancing Plot and Character](https://doi.org/10.1613/jair.2989)
 
@@ -1191,7 +1191,7 @@ Un solveur écrit deux conduites de voix sur la même basse : l'une respecte les
 - **Extensions** : Quatre voix ; styles de rendu ; détection automatique de la faute depuis l'audio seul.
 - **Faisabilité** : Solveur sur CPU ; rendu génératif sur GPU modeste ou par API ; budget cible inférieur à 10 €. Plan B : audios figés, analyse locale.
 
-**CoursIA** : [Conduite de voix](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-21-VoiceLeading-Python.ipynb) · [Rendu GenAI de la conduite de voix](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/04-Applications/04-14-VoiceLeading-Rendu-GenAI.ipynb) · [MusicGen](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/02-Advanced/02-3-MusicGen-Generation.ipynb)
+**CoursIA** : [Conduite de voix](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-21-VoiceLeading-Python.ipynb) · [Rendu GenAI de la conduite de voix](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/04-Applications/Audio-04-14-VoiceLeading-Rendu-GenAI-Python.ipynb) · [MusicGen](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/02-Advanced/Audio-02-03-Generation-Musicale-Autoregressive-Python.ipynb)
 
 **Références** : [music21](https://www.music21.org/music21docs/) · [librosa](https://librosa.org/doc/latest/index.html) · [MusicGen](https://arxiv.org/abs/2306.05284)
 
@@ -1208,7 +1208,7 @@ Avec les mêmes bulletins, deux modes de scrutin peuvent élire deux candidats d
 - **Extensions** : Troisième scrutin ; profil minimal qui produit le désaccord ; explication pour un public de collégiens.
 - **Faisabilité** : Python sur CPU ; budget cible inférieur à 5 €. Plan B : explications figées, dépouillement et vérification locaux.
 
-**CoursIA** : [Méthodes de vote](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GameTheory/SocialChoice/ChoixSocial-03-Voting-Methods-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Méthodes de vote](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GameTheory/SocialChoice/ChoixSocial-03-Voting-Methods-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Stanford Encyclopedia — Voting Methods](https://plato.stanford.edu/entries/voting-methods/) · [pref_voting](https://pref-voting.readthedocs.io/) · [Stanford Encyclopedia — Arrow's Theorem](https://plato.stanford.edu/entries/arrows-theorem/)
 
@@ -1225,7 +1225,7 @@ Faire deviner « volcan » sans dire « lave », « éruption » ni « montagne 
 - **Extensions** : Indice pour deux notions à la fois ; modèle de locuteur pragmatique ; devineur artificiel comparé aux lecteurs.
 - **Faisabilité** : Embeddings locaux sur CPU ; budget cible inférieur à 3 €. Plan B : indices figés, mesures locales.
 
-**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Word2Vec](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/NLP/08-Word2Vec-CBOW-SkipGram.ipynb) · [Rational Speech Acts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Applications/Pyro_RSA_Hyperbole.ipynb)
+**CoursIA** : [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Word2Vec](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/NLP/08-Word2Vec-CBOW-SkipGram.ipynb) · [Rational Speech Acts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Probas/Applications/RSA-01-Rational-Speech-Act-Python.ipynb)
 
 **Références** : [Word2Vec](https://arxiv.org/abs/1301.3781) · [Playing Codenames with Language Graphs and Word Embeddings](https://arxiv.org/abs/2105.05885) · [Probabilistic Language Understanding](https://www.problang.org/)
 
@@ -1242,7 +1242,7 @@ Quand deux scrutins se contredisent, l'explication utile nomme la propriété en
 - **Extensions** : Noms connotés contre noms neutres ; classement de compromis de Kemeny ; cas sans vainqueur de Condorcet.
 - **Faisabilité** : Python sur CPU ; budget cible inférieur à 3 €. Plan B : explications figées, calcul local.
 
-**CoursIA** : [Kemeny, paires classées, Dodgson](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GameTheory/SocialChoice/ChoixSocial-08-Kemeny-RankedPairs-Dodgson-Python.ipynb) · [Méthodes de vote](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GameTheory/SocialChoice/ChoixSocial-03-Voting-Methods-Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb)
+**CoursIA** : [Kemeny, paires classées, Dodgson](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GameTheory/SocialChoice/ChoixSocial-08-Kemeny-RankedPairs-Dodgson-Python.ipynb) · [Méthodes de vote](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GameTheory/SocialChoice/ChoixSocial-03-Voting-Methods-Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb)
 
 **Références** : [Stanford Encyclopedia — Voting Methods](https://plato.stanford.edu/entries/voting-methods/) · [Stanford Encyclopedia — Social Choice Theory](https://plato.stanford.edu/entries/social-choice/) · [pref_voting](https://pref-voting.readthedocs.io/)
 
@@ -1276,7 +1276,7 @@ Au Wordle, le meilleur coup est celui qui réduit le plus l'ensemble des mots po
 - **Extensions** : Mode difficile ; explication du coup en français ; variante à six lettres.
 - **Faisabilité** : Python sur CPU ; budget cible inférieur à 5 €. Plan B : parties du modèle enregistrées, solveur local.
 
-**CoursIA** : [Wordle](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-07-Wordle-Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/02_PromptEngineering.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Wordle](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-07-Wordle-Python.ipynb) · [Prompt engineering](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-02-PromptEngineering-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Wordle is NP-hard](https://arxiv.org/abs/2203.16713) · [A Mathematical Theory of Communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) · [Python — collections.Counter](https://docs.python.org/3/library/collections.html#collections.Counter)
 
@@ -1293,7 +1293,7 @@ Un commentateur sportif dit ce qui vient de se passer et ce qui menace. Sur une 
 - **Extensions** : Commentaire en direct sous contrainte de temps ; niveau débutant ou expert ; autre jeu.
 - **Faisabilité** : Moteur sur CPU ; synthèse vocale locale ; budget cible inférieur à 5 €. Plan B : commentaires figés, vérification locale.
 
-**CoursIA** : [Puissance 4 et recherche adverse](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-14-ConnectFour-Adversarial-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Synthèse vocale locale](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/01-5-Kokoro-TTS-Local.ipynb)
+**CoursIA** : [Puissance 4 et recherche adverse](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-14-ConnectFour-Adversarial-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Synthèse vocale locale](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Audio/01-Foundation/Audio-01-5-TTS-Local-ONNX-Python.ipynb)
 
 **Références** : [John's Connect Four Playground](https://tromp.github.io/c4/c4.html) · [AlphaZero](https://arxiv.org/abs/1712.01815) · [Learning to Generate Move-by-Move Commentary for Chess Games](https://aclanthology.org/P18-1154/)
 
@@ -1312,7 +1312,7 @@ Une preuve écrite par un LLM a l'air juste jusqu'à ce qu'un assistant de preuv
 - **Extensions** : Recherche de lemmes dans la bibliothèque ; esquisse en français puis formalisation ; énoncés d'un niveau supérieur.
 - **Faisabilité** : Lean 4 sur CPU ; installation à prévoir dès la première semaine ; budget cible inférieur à 10 €. Plan B : tentatives du modèle figées, compilation locale.
 
-**CoursIA** : [Lean et LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Lean/Lean-07-LLM-Integration-Lean-Python.ipynb) · [Preuve agentique](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Lean/Lean-08-Agentic-Proving-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb)
+**CoursIA** : [Lean et LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Lean/Lean-07-LLM-Integration-Lean-Python.ipynb) · [Preuve agentique](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Lean/Lean-08-Agentic-Proving-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb)
 
 **Références** : [LeanDojo](https://arxiv.org/abs/2306.15626) · [miniF2F](https://arxiv.org/abs/2109.00110) · [Draft, Sketch, and Prove](https://arxiv.org/abs/2210.12283) · [Lean](https://lean-lang.org/)
 
@@ -1329,7 +1329,7 @@ Une question comme « quels auteurs ont travaillé avec un lauréat né la même
 - **Extensions** : Graphe extrait automatiquement du texte ; questions d'agrégation ; réponses avec chemin de preuve affiché.
 - **Faisabilité** : rdflib et embeddings locaux sur CPU ; budget cible inférieur à 8 €. Plan B : requêtes générées figées, exécution locale.
 
-**CoursIA** : [GraphRAG](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-12-GraphRAG-Python.ipynb) · [SPARQL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-04-SPARQL-Python.ipynb) · [RAG moderne](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/05_RAG_Modern.ipynb)
+**CoursIA** : [GraphRAG](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-12-GraphRAG-Python.ipynb) · [SPARQL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-04-SPARQL-Python.ipynb) · [RAG moderne](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-05-RAG_Modern-Python.ipynb)
 
 **Références** : [From Local to Global: A Graph RAG Approach](https://arxiv.org/abs/2404.16130) · [W3C — SPARQL 1.1](https://www.w3.org/TR/sparql11-query/) · [HotpotQA](https://arxiv.org/abs/1809.09600)
 
@@ -1346,7 +1346,7 @@ Extraire des faits d'un texte vers un graphe est facile à faire mal : une date 
 - **Extensions** : Formes SHACL proposées par le modèle ; alignement sur un vocabulaire public ; fusion de deux notices sur la même entité.
 - **Faisabilité** : rdflib et pySHACL sur CPU ; budget cible inférieur à 5 €. Plan B : extractions figées, validation locale.
 
-**CoursIA** : [SHACL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-08-SHACL-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [SPARQL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-04-SPARQL-Python.ipynb)
+**CoursIA** : [SHACL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-08-SHACL-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [SPARQL](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SemanticWeb/SW-04-SPARQL-Python.ipynb)
 
 **Références** : [W3C — SHACL](https://www.w3.org/TR/shacl/) · [W3C — RDF 1.1 Primer](https://www.w3.org/TR/rdf11-primer/) · [pySHACL](https://github.com/RDFLib/pySHACL) · [LLMs for Knowledge Graph Construction and Reasoning](https://arxiv.org/abs/2305.13168)
 
@@ -1363,7 +1363,7 @@ Dans un débat, chaque argument en attaque d'autres. Une fois le graphe des atta
 - **Extensions** : Repérage des sophismes ; arguments pondérés ; débat à trois camps.
 - **Faisabilité** : Solveur sur CPU ; débats fictifs sur des sujets non sensibles ; budget cible inférieur à 8 €. Plan B : extractions figées, solveur local.
 
-**CoursIA** : [Cadres de Dung](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/ArgumentAnalysis/Argumentation-03-Dung-AF-Semantics-Python.ipynb) · [Dialogues entre agents](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Tweety/Tweety-08-Agent-Dialogues-Python.ipynb) · [Taxonomie des sophismes](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/FallacyDetection/01_taxonomy_intro.ipynb)
+**CoursIA** : [Cadres de Dung](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/ArgumentAnalysis/Argumentation-03-Dung-AF-Semantics-Python.ipynb) · [Dialogues entre agents](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/Tweety/Tweety-08-Agent-Dialogues-Python.ipynb) · [Taxonomie des sophismes](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/FallacyDetection/Fallacy-01-taxonomy-intro-Python.ipynb)
 
 **Références** : [On the acceptability of arguments](https://doi.org/10.1016/0004-3702(94)00041-X) · [Argument Mining: A Survey](https://doi.org/10.1162/coli_a_00364) · [TweetyProject](https://tweetyproject.org/) · [Logical Fallacy Detection](https://arxiv.org/abs/2202.13758)
 
@@ -1380,7 +1380,7 @@ Dans un débat, chaque argument en attaque d'autres. Une fois le graphe des atta
 - **Extensions** : Règles récursives ; invention de prédicats ; explication de la règle apprise.
 - **Faisabilité** : Prolog ou Python sur CPU ; budget cible inférieur à 5 €. Plan B : hypothèses du modèle figées, test local.
 
-**CoursIA** : [LLM et apprentissage symbolique](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SymbolicLearning/SL-9-LLM-SymbolicLearning.ipynb) · [Programmation logique inductive](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SymbolicLearning/SL-4-InductiveLogicProgramming.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [LLM et apprentissage symbolique](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ApprentissageSymbolique/SL-09-LLM-SymbolicLearning-Python.ipynb) · [Programmation logique inductive](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ApprentissageSymbolique/SL-04-InductiveLogicProgramming-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Hypothesis Search](https://arxiv.org/abs/2309.05660) · [Learning programs by learning from failures](https://arxiv.org/abs/2005.02259) · [Inductive logic programming at 30](https://arxiv.org/abs/2102.10556)
 
@@ -1397,7 +1397,7 @@ Un LLM lit un contrat Solidity et signale des failles ; beaucoup sont fausses, q
 - **Extensions** : Correctif proposé et re-testé ; contrats plus longs ; invariants écrits sans l'aide du modèle.
 - **Faisabilité** : Foundry sur CPU, réseau local de test uniquement, aucun déploiement réel ; budget cible inférieur à 8 €. Plan B : alertes figées, fuzzing local.
 
-**CoursIA** : [Solidity assisté par LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SmartContracts/02-Solidity-Advanced/SC-11-LLM-Assisted-Python.ipynb) · [Fuzzing et invariants](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SmartContracts/03-Foundry-Testing/SC-13-Fuzz-Invariants-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Solidity assisté par LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SmartContracts/02-Solidity-Advanced/SC-11-LLM-Assisted-Python.ipynb) · [Fuzzing et invariants](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SmartContracts/03-Foundry-Testing/SC-13-Fuzz-Invariants-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Solidity](https://docs.soliditylang.org/) · [Foundry Book](https://book.getfoundry.sh/) · [Slither](https://github.com/crytic/slither) · [Do you still need a manual smart contract audit?](https://arxiv.org/abs/2306.12338)
 
@@ -1414,7 +1414,7 @@ Devant un tableau de mesures, trouver la formule qui les relie. La régression s
 - **Extensions** : Contrôle des unités ; lois inventées qui n'existent dans aucun manuel ; bruit croissant.
 - **Faisabilité** : PySR ou recherche maison sur CPU ; budget cible inférieur à 8 €. Plan B : propositions du modèle figées, ajustement local.
 
-**CoursIA** : [AI Feynman](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SymbolicLearning/SL-14-AIFeynman-Discover-Equations.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/07_Code_Interpreter.ipynb) · [LLM et apprentissage symbolique](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SymbolicLearning/SL-9-LLM-SymbolicLearning.ipynb)
+**CoursIA** : [AI Feynman](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ApprentissageSymbolique/SL-14-AIFeynman-Discover-Equations-Python.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-07-Code_Interpreter-Python.ipynb) · [LLM et apprentissage symbolique](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ApprentissageSymbolique/SL-09-LLM-SymbolicLearning-Python.ipynb)
 
 **Références** : [AI Feynman](https://arxiv.org/abs/1905.11481) · [LLM-SR](https://arxiv.org/abs/2404.18400) · [PySR](https://arxiv.org/abs/2305.01582)
 
@@ -1431,7 +1431,7 @@ L'algorithme L* apprend un automate en posant des questions : « ce mot est-il a
 - **Extensions** : Oracle qui s'abstient ; description ambiguë ; apprentissage du comportement d'un petit assistant conversationnel.
 - **Faisabilité** : AALpy sur CPU ; budget cible inférieur à 8 €, à borner par le nombre de questions. Plan B : réponses de l'oracle mises en cache, apprentissage local.
 
-**CoursIA** : [Apprentissage actif d'automates](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SymbolicLearning/SL-10-ActiveAutomataLearning.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb) · [Décodage contraint](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03c_Constrained_Decoding_Python.ipynb)
+**CoursIA** : [Apprentissage actif d'automates](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ApprentissageSymbolique/SL-10-ActiveAutomataLearning-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Décodage contraint](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03c-Constrained_Decoding-Python.ipynb)
 
 **Références** : [Learning regular sets from queries and counterexamples](https://doi.org/10.1016/0890-5401(87)90052-6) · [AALpy](https://github.com/DES-Lab/AALpy) · [LearnLib](https://learnlib.de/)
 
@@ -1450,7 +1450,7 @@ Un LLM classe des titres de presse en bonnes ou mauvaises nouvelles et le backte
 - **Extensions** : Agent à plusieurs rôles ; signaux combinés à des indicateurs de prix ; intervalle de confiance par rééchantillonnage.
 - **Faisabilité** : Données publiques et backtest local ; budget cible inférieur à 10 €. Plan B : signaux figés, backtest rejoué sans réseau.
 
-**CoursIA** : [Signaux de trading par LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/QuantConnect/Python/QC-Py-26-LLM-Trading-Signals.ipynb) · [Agent de trading multi-LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/QuantConnect/Python/QC-Py-44-Agent-Trading-Multi-LLM.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Signaux de trading par LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/QuantConnect/Python/QC-Py-26-LLM-Trading-Signals-Python.ipynb) · [Agent de trading multi-LLM](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/QuantConnect/Python/QC-Py-44-Agent-Trading-Multi-LLM-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [FinBERT](https://arxiv.org/abs/1908.10063) · [Can ChatGPT Forecast Stock Price Movements?](https://arxiv.org/abs/2304.07619) · [QuantConnect — Documentation](https://www.quantconnect.com/docs/v2)
 
@@ -1467,7 +1467,7 @@ Les modèles de diffusion ne produisent pas que des images : ils peuvent génér
 - **Extensions** : Génération conditionnée par un régime ; séries à plusieurs variables ; comparaison à un modèle antagoniste.
 - **Faisabilité** : Entraînement court sur GPU modeste ou CPU pour des séries très courtes ; budget nul possible. Plan B : séries générées figées, évaluation locale.
 
-**CoursIA** : [Séries synthétiques par diffusion](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/QuantConnect/Python/QC-Py-43-Diffusion-Series-Synthetiques.ipynb) · [Séries temporelles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ML.Net/ML-05-TimeSeries-Python.ipynb) · [Séries temporelles classiques](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ML.Net/ML-05b-Series-Temporelles-Classiques-Python.ipynb)
+**CoursIA** : [Séries synthétiques par diffusion](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/QuantConnect/Python/QC-Py-43-Diffusion-Series-Synthetiques-Python.ipynb) · [Séries temporelles](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ML.Net/ML-05-TimeSeries-Python.ipynb) · [Séries temporelles classiques](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ML.Net/ML-05b-Series-Temporelles-Classiques-Python.ipynb)
 
 **Références** : [DDPM](https://arxiv.org/abs/2006.11239) · [TimeGrad](https://arxiv.org/abs/2101.12072) · [Diffusion-TS](https://arxiv.org/abs/2403.01742) · [TimeGAN](https://papers.nips.cc/paper/2019/hash/c9efe5f26cd17ba6216bbe2a7d26d490-Abstract.html)
 
@@ -1484,7 +1484,7 @@ Les modèles de diffusion ne produisent pas que des images : ils peuvent génér
 - **Extensions** : Boucle d'amélioration automatique de la récompense ; curriculum ; détection du contournement par un second modèle.
 - **Faisabilité** : Gymnasium et Stable-Baselines3 sur CPU ; budget cible inférieur à 5 €. Plan B : récompenses générées figées, entraînement local.
 
-**CoursIA** : [Façonnage de récompense et curriculum](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/RL/RL-10-Reward-Shaping-Curriculum-Python.ipynb) · [Falsification de récompense](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/RL/RL-17-Reward-Tampering-Python.ipynb) · [Reward hacking](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/RL/PostTraining/RLPT-03-Reward-Hacking-Python.ipynb)
+**CoursIA** : [Façonnage de récompense et curriculum](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ApprentissageParRenforcement/RL-10-Reward-Shaping-Curriculum-Python.ipynb) · [Falsification de récompense](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ApprentissageParRenforcement/RL-17-Reward-Tampering-Python.ipynb) · [Reward hacking](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ApprentissageParRenforcement/PostTraining/RLPT-03-Reward-Hacking-Python.ipynb)
 
 **Références** : [Eureka](https://arxiv.org/abs/2310.12931) · [Reward Tampering Problems and Solutions](https://arxiv.org/abs/1908.04734) · [Concrete Problems in AI Safety](https://arxiv.org/abs/1606.06565) · [Gymnasium](https://gymnasium.farama.org/)
 
@@ -1501,7 +1501,7 @@ Régler un modèle, c'est chercher dans un espace de paramètres avec peu d'essa
 - **Extensions** : Départ à froid depuis la description de la tâche ; arrêt anticipé ; coût en tokens rapporté au temps de calcul gagné.
 - **Faisabilité** : scikit-learn sur CPU ; budget cible inférieur à 5 €. Plan B : propositions du modèle figées, entraînements locaux.
 
-**CoursIA** : [Réglage d'hyperparamètres](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-18-HyperparameterTuning-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Réglage d'hyperparamètres](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-18-HyperparameterTuning-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Optuna](https://arxiv.org/abs/1907.10902) · [Using Large Language Models for Hyperparameter Optimization](https://arxiv.org/abs/2312.04528) · [LLAMBO](https://arxiv.org/abs/2402.03921)
 
@@ -1518,7 +1518,7 @@ Aucun solveur n'est le meilleur partout : selon l'instance, la recherche locale 
 - **Extensions** : Ordonnancement de plusieurs solveurs ; choix des paramètres ; justification du choix confrontée aux mesures.
 - **Faisabilité** : Solveurs libres sur CPU ; limite de temps courte par instance ; budget cible inférieur à 5 €. Plan B : table de performances et choix figés.
 
-**CoursIA** : [Sélection d'algorithmes](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-22-AlgorithmSelection-Python.ipynb) · [Sélection d'algorithmes en métaheuristiques](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part4-Metaheuristics/MGS-16-AlgorithmSelection.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+**CoursIA** : [Sélection d'algorithmes](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part3-Cas-pratiques/App-22-AlgorithmSelection-Python.ipynb) · [Sélection d'algorithmes en métaheuristiques](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part4-Metaheuristics/MGS-16-AlgorithmSelection-CSharp.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Algorithm Selection for Combinatorial Search Problems: A Survey](https://arxiv.org/abs/1210.7959) · [ASlib](https://arxiv.org/abs/1506.02465) · [SATzilla](https://arxiv.org/abs/1111.2249)
 
@@ -1535,7 +1535,7 @@ Un agent d'analyse de données enchaîne plan, code, exécution, vérification e
 - **Extensions** : Budget d'itérations appris ; questions à plusieurs tables ; critère d'arrêt fondé sur la confiance.
 - **Faisabilité** : pandas en bac à sable sur CPU ; budget cible inférieur à 10 €. Plan B : traces d'exécution figées, mesures rejouées localement.
 
-**CoursIA** : [Agent d'analyse de données](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/DataScienceWithAgents/06-Data-Agents/Day3-Data-Agents/Labs/Lab7-Data-Analysis-Agent/Lab7-Data-Analysis-Agent.ipynb) · [Boucle planificateur-codeur](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/DataScienceWithAgents/07-Agent-Orchestration/Day5-DS-Star/Lab11-Planner-Coder-Loop.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/07_Code_Interpreter.ipynb)
+**CoursIA** : [Agent d'analyse de données](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/AgentsDonnees/Day3-Data-Agents/Labs/Lab7-Data-Analysis-Agent/AgD-07-Data-Analysis-Agent-Python.ipynb) · [Boucle planificateur-codeur](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/OrchestrationAgents/Day5-DS-Star/OA-11-Planner-Coder-Loop-Python.ipynb) · [Code interpreter](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-07-Code_Interpreter-Python.ipynb)
 
 **Références** : [Data Interpreter](https://arxiv.org/abs/2402.18679) · [DS-1000](https://arxiv.org/abs/2211.11501) · [InfiAgent-DABench](https://arxiv.org/abs/2401.05507)
 
@@ -1552,7 +1552,7 @@ Un recommandeur classique donne à chaque film un numéro arbitraire. Une approc
 - **Extensions** : Longueur du code ; descriptions enrichies par un LLM ; diversité des recommandations.
 - **Faisabilité** : Entraînement court sur CPU ou GPU modeste ; budget nul possible. Plan B : embeddings et codes précalculés, évaluation locale.
 
-**CoursIA** : [Identifiants sémantiques](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ML.Net/ML-07b-SemanticIDs-Recommandation-Python.ipynb) · [Embeddings depuis zéro](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/03-Embeddings-From-Scratch.ipynb) · [Stockage vectoriel](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/05-Stockage-Vectoriel.ipynb)
+**CoursIA** : [Identifiants sémantiques](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/ML/ML.Net/ML-07b-SemanticIDs-Recommandation-Python.ipynb) · [Embeddings depuis zéro](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/RAG-03-Embeddings-From-Scratch-Python.ipynb) · [Stockage vectoriel](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/RAG-05-Stockage-Vectoriel-Python.ipynb)
 
 **Références** : [TIGER](https://arxiv.org/abs/2305.05065) · [Differentiable Search Index](https://arxiv.org/abs/2202.06991) · [MovieLens](https://grouplens.org/datasets/movielens/)
 
@@ -1571,7 +1571,7 @@ Un jailbreak en plusieurs tours ne contient souvent aucune phrase interdite : il
 - **Extensions** : Attaques adaptatives qui connaissent le détecteur ; combinaison des deux signaux ; coût de calcul par tour.
 - **Faisabilité** : Modèle local de moins de 2 milliards de paramètres sur CPU, conversations publiques ou synthétiques ; aucune API payante. Plan B : états du modèle pré-extraits, seule la détection tourne en direct.
 
-**CoursIA** : [Trajectoires de croyances](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/IIT/ICT-Series/ICT-Argumentation-BeliefTrajectories-Python.ipynb) · [Direction du refus](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Control/Control-Refusal-Direction.ipynb) · [Red team au-delà de l’injection](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/RedTeam/RedTeam-Beyond-Injection.ipynb) · [Sécurité des prompts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/09b_Prompt_Security_RedTeam.ipynb)
+**CoursIA** : [Trajectoires de croyances](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/IIT/ICT-Series/ICT-Argumentation-BeliefTrajectories-Python.ipynb) · [Direction du refus](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Control/Security-08-Control-Refusal-Direction-Python.ipynb) · [Red team au-delà de l’injection](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/RedTeam/Security-11-RedTeam-Beyond-Injection-Python.ipynb) · [Sécurité des prompts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/09b_Prompt_Security_RedTeam.ipynb)
 
 **Références** : [JailbreakBench](https://arxiv.org/abs/2404.01318) · [Llama Guard](https://arxiv.org/abs/2312.06674) · [Refusal in Language Models Is Mediated by a Single Direction](https://arxiv.org/abs/2406.11717) · [Crescendo multi-turn jailbreak](https://arxiv.org/abs/2404.01833)
 
@@ -1605,7 +1605,7 @@ Filtrer les injections de prompt revient à deviner l'intention d'un texte. Une 
 - **Extensions** : Politiques par outil ; serveur MCP hostile dont la description change ; coût en appels de modèle.
 - **Faisabilité** : Outils simulés en local, API texte ou modèle local ; budget inférieur à 8 €. Plan B : plans figés, interpréteur et politiques testés seuls.
 
-**CoursIA** : [Surface d’attaque des outils MCP](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Tooling/Tooling-MCP-Attack-Surface.ipynb) · [Red team au-delà de l’injection](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/RedTeam/RedTeam-Beyond-Injection.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Sécurité des prompts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/09b_Prompt_Security_RedTeam.ipynb)
+**CoursIA** : [Surface d’attaque des outils MCP](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Tooling/Security-09-Tooling-MCP-Attack-Surface-Python.ipynb) · [Red team au-delà de l’injection](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/RedTeam/Security-11-RedTeam-Beyond-Injection-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Sécurité des prompts](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/09b_Prompt_Security_RedTeam.ipynb)
 
 **Références** : [Defeating Prompt Injections by Design (CaMeL)](https://arxiv.org/abs/2503.18813) · [AgentDojo](https://arxiv.org/abs/2406.13352) · [Indirect prompt injection](https://arxiv.org/abs/2302.12173) · [Model Context Protocol specification](https://modelcontextprotocol.io/specification)
 
@@ -1622,7 +1622,7 @@ Un assistant de code écrit volontiers un chiffrement qui fonctionne et qui est 
 - **Extensions** : Boucle de réparation guidée par le test qui échoue ; même étude en C# ; tâches de dérivation de clé et d'échange de clés.
 - **Faisabilité** : Bibliothèque cryptography en local, aucun secret réel, API texte ou modèle local ; budget inférieur à 6 €. Plan B : sorties de modèle figées, batterie de tests seule.
 
-**CoursIA** : [Garde-fous Roslyn](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Vibe-Coding/analyzers/Roslyn-Code-Guardrails.ipynb) · [Chiffrement homomorphe](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SmartContracts/04-Privacy-Cryptography/SC-16-Homomorphic-Encryption-Python.ipynb) · [Preuves à divulgation nulle](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SmartContracts/04-Privacy-Cryptography/SC-15-Zero-Knowledge-Proofs-Python.ipynb)
+**CoursIA** : [Garde-fous Roslyn](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Vibe-Coding/analyzers/Vibe-01-Roslyn-Code-Guardrails-CSharp.ipynb) · [Chiffrement homomorphe](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SmartContracts/04-Privacy-Cryptography/SC-16-Homomorphic-Encryption-Python.ipynb) · [Preuves à divulgation nulle](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SmartContracts/04-Privacy-Cryptography/SC-15-Zero-Knowledge-Proofs-Python.ipynb)
 
 **Références** : [Asleep at the Keyboard? Copilot code security](https://arxiv.org/abs/2108.09293) · [CyberSecEval](https://arxiv.org/abs/2312.04724) · [NIST SP 800-38D (GCM)](https://doi.org/10.6028/NIST.SP.800-38D) · [pyca/cryptography](https://cryptography.io/en/latest/)
 
@@ -1639,7 +1639,7 @@ Quelques exemples d'entraînement porteurs d'un déclencheur suffisent à instal
 - **Extensions** : Déclencheur paraphrasé plus discret ; modèle génératif de code ; comparaison avec une sonde sur les poids.
 - **Faisabilité** : Petit modèle de type DistilBERT sur CPU, corpus public ; aucune API. Plan B : activations pré-calculées, seule la détection tourne.
 
-**CoursIA** : [Neurones dormants](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Oversight/Backdoor-Dormant-Neurons.ipynb) · [Red team au-delà de l’injection](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/RedTeam/RedTeam-Beyond-Injection.ipynb) · [Porte dérobée dans du code](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Oversight/Backdoor-Code-From-Scratch.ipynb)
+**CoursIA** : [Neurones dormants](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Oversight/Security-06-Backdoor-Dormant-Neurons-Python.ipynb) · [Red team au-delà de l’injection](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/RedTeam/Security-11-RedTeam-Beyond-Injection-Python.ipynb) · [Porte dérobée dans du code](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Oversight/Security-05-Backdoor-Code-From-Scratch-Python.ipynb)
 
 **Références** : [Spectral Signatures in Backdoor Attacks](https://arxiv.org/abs/1811.00636) · [BadNets](https://arxiv.org/abs/1708.06733) · [Activation Clustering](https://arxiv.org/abs/1811.03728) · [Sleeper Agents](https://arxiv.org/abs/2401.05566)
 
@@ -1656,7 +1656,7 @@ Dans un domaine régulé, une réponse ne vaut que si elle change pour une bonne
 - **Extensions** : Rapport d'audit par décision ; débat entre deux modèles ; effet d'un raisonnement explicite avant réponse.
 - **Faisabilité** : API texte ou modèle local, cas synthétiques ; budget inférieur à 8 €. Plan B : réponses figées, analyse des graphes en local.
 
-**CoursIA** : [Maintien de la vérité et ICT](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/IIT/ICT-Series/ICT-Argumentation-TruthMaintenance-Python.ipynb) · [JTMS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/ArgumentAnalysis/Argumentation-06-JTMS-Python.ipynb) · [Débat et sûreté](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/ArgumentAnalysis/Argumentation-11-Debate-Protocol-Safety-Python.ipynb)
+**CoursIA** : [Maintien de la vérité et ICT](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/IIT/ICT-Series/ICT-Argumentation-TruthMaintenance-Python.ipynb) · [JTMS](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/ArgumentAnalysis/Argumentation-06-JTMS-Python.ipynb) · [Débat et sûreté](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/ArgumentAnalysis/Argumentation-08-ExecutionRestitutionSurete/Argumentation-11-Debate-Protocol-Safety-Python.ipynb)
 
 **Références** : [Towards Understanding Sycophancy in Language Models](https://arxiv.org/abs/2310.13548) · [Are You Sure? The FlipFlop Experiment](https://arxiv.org/abs/2311.08596) · [Discovering Language Model Behaviors with Model-Written Evaluations](https://arxiv.org/abs/2212.09251)
 
@@ -1673,6 +1673,6 @@ Un agent qui demande confirmation à chaque geste n'est pas utilisé ; un agent 
 - **Extensions** : Budget de risque par session ; explication présentée à l'humain ; journal d'audit rejouable.
 - **Faisabilité** : Outils simulés en local, API texte ou modèle local ; budget inférieur à 8 €. Plan B : traces d'agent figées, politique rejouée seule.
 
-**CoursIA** : [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/04_Function_Calling.ipynb) · [Surface d’attaque des outils MCP](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Tooling/Tooling-MCP-Attack-Surface.ipynb) · [Red team au-delà de l’injection](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/RedTeam/RedTeam-Beyond-Injection.ipynb)
+**CoursIA** : [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Surface d’attaque des outils MCP](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/Tooling/Security-09-Tooling-MCP-Attack-Surface-Python.ipynb) · [Red team au-delà de l’injection](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Security/RedTeam/Security-11-RedTeam-Beyond-Injection-Python.ipynb)
 
 **Références** : [ToolEmu: Identifying the Risks of LM Agents](https://arxiv.org/abs/2309.15817) · [τ-bench](https://arxiv.org/abs/2406.12045) · [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)

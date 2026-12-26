@@ -133,6 +133,6 @@ Fixez d’abord la règle d’application. Si le texte ne précise pas le régim
 
 # Pour poursuivre
 
-[Chapitre VIII · mécanismes, images, agents et évaluation](https://github.com/jsboige/CoursIA/tree/main/slides/08-ia-generative) · [Notebook : grounding](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/01-Hands-On-Grounding.ipynb) · [Notebook : sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/03_Structured_Outputs.ipynb)
+[Chapitre VIII · mécanismes, images, agents et évaluation](https://github.com/jsboige/CoursIA/tree/main/slides/08-ia-generative) · [Notebook : grounding](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/RAG-et-Memoire-Semantique/RAG-01-Hands-On-Grounding-Python.ipynb) · [Notebook : sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Ticket de sortie :** donnez une affirmation prouvée, une information inconnue et un test qui les distingue.

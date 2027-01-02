@@ -588,7 +588,7 @@ Dire qu'une grille n'a pas de solution est facile ; dire pourquoi, en citant le 
 - **Extensions** : Explication pas à pas ; grilles de Sudoku ; plusieurs noyaux pour la même grille.
 - **Faisabilité** : Z3 sur CPU ; grilles 4×4 à 6×6 ; budget cible inférieur à 5 €. Plan B : lot de sorties figées livré avec les entrées et le vérificateur.
 
-**CoursIA** : [Z3 — Unsat cores](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13-UnsatCores-Python.ipynb) · [Z3 — Noyaux minimaux](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
+**CoursIA** : [Z3 — Unsat cores](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-13-UnsatCores-Python.ipynb) · [Z3 — Noyaux minimaux](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-13b-UnsatCores-MUS-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [Z3 Guide](https://microsoft.github.io/z3guide/) · [Explications pas à pas de CSP](https://arxiv.org/abs/2006.06343) · [Calcul de sous-ensembles minimaux insatisfaisables](https://doi.org/10.1007/s10817-007-9084-z)
 
@@ -639,7 +639,7 @@ Deux règles tarifaires semblent équivalentes. Au lieu de demander au modèle s
 - **Extensions** : Recherche du contre-exemple par Z3 ; règles à seuils ; réduction automatique du contre-exemple.
 - **Faisabilité** : Python pur ; GPU inutile ; budget cible inférieur à 5 €. Plan B : lot de propositions figées, interpréteur local.
 
-**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Z3 — Introduction](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-01-Introduction-Python.ipynb)
+**CoursIA** : [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb) · [Z3 — Introduction](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-01-Introduction-Python.ipynb)
 
 **Références** : [Hypothesis](https://hypothesis.readthedocs.io/) · [QuickCheck](https://doi.org/10.1145/351240.351266) · [Z3 Guide](https://microsoft.github.io/z3guide/)
 
@@ -673,7 +673,7 @@ Une énigme de déduction à quatre personnages n'est réussie que si ses indice
 - **Extensions** : Difficulté mesurée par le nombre d'étapes de déduction ; indices négatifs ; énigme d'Einstein complète.
 - **Faisabilité** : Python ou Z3 sur CPU ; budget cible inférieur à 5 €. Plan B : lot d'indices figés et énumérateur local.
 
-**CoursIA** : [Z3 — Énigme d'Einstein](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-09-Enigme-Einstein-Python.ipynb) · [CSP — Fondamentaux](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-01-Fundamentals-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
+**CoursIA** : [Z3 — Énigme d'Einstein](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-09-Enigme-Einstein-Python.ipynb) · [CSP — Fondamentaux](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/Search/Part2-CSP/CSP-01-Fundamentals-Python.ipynb) · [Sorties structurées](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-03-Structured_Outputs-Python.ipynb)
 
 **Références** : [SatLM](https://arxiv.org/abs/2305.09656) · [Logic-LM](https://arxiv.org/abs/2305.12295) · [Z3 Guide](https://microsoft.github.io/z3guide/)
 
@@ -792,7 +792,7 @@ Un responsable décrit ses livraisons par message : adresses, créneaux, capacit
 - **Extensions** : Optimisation du coût ; préférences pondérées ; dialogue de relâchement en plusieurs tours.
 - **Faisabilité** : Z3 sur CPU ; données fictives uniquement, aucun conseil médical ; budget cible inférieur à 5 €. Plan B : traductions figées, solveur local.
 
-**CoursIA** : [Z3 — Meal planner](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-16-Meal-Planner-Python.ipynb) · [Z3 — Capstone patient](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SMT/Z3-API/Z3-16c-Meal-Planner-Patient-Capstone-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb)
+**CoursIA** : [Z3 — Meal planner](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-16-Meal-Planner-Python.ipynb) · [Z3 — Capstone patient](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/SymbolicAI/SolveursSMT/Z3/Z3-16c-Meal-Planner-Patient-Capstone-Python.ipynb) · [Function calling](https://github.com/jsboige/CoursIA/blob/main/MyIA.AI.Notebooks/GenAI/Texte/Texte-04-Function_Calling-Python.ipynb)
 
 **Références** : [Z3 Guide](https://microsoft.github.io/z3guide/) · [SatLM](https://arxiv.org/abs/2305.09656) · [Logic-LM](https://arxiv.org/abs/2305.12295)
 
